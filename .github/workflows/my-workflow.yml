@@ -1,0 +1,16 @@
+name: My Workflow
+on:
+  push:
+    branches:
+      - main
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print message
+        run: echo "This is the build job"
+  push-the-code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print message
+        run: echo "This is the push-the-code job"
